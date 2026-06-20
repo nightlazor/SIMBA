@@ -1,0 +1,44 @@
+# ── Cached embeddings (large binary files, regenerated automatically) ─────────
+*.npy
+embeddings_ibm_cols.txt
+
+# ── Datasets (download instructions in README) ────────────────────────────────
+archive.zip
+*.csv
+car.data
+
+# ── LaTeX build artifacts ─────────────────────────────────────────────────────
+arxiv_paper/*.aux
+arxiv_paper/*.bbl
+arxiv_paper/*.blg
+arxiv_paper/*.log
+arxiv_paper/*.out
+arxiv_paper/*.toc
+arxiv_paper/*.fls
+arxiv_paper/*.fdb_latexmk
+arxiv_paper/*.synctex.gz
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+
+# ── Internal patch / generation scripts (not useful to end users) ─────────────
+patch_*.py
+create_car_evaluation_notebook.py
+run_car_eval.py
+generate_pdf.py
+readme_to_pdf.py
+
+# ── Misc ──────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
